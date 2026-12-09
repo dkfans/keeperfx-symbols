@@ -359,3 +359,4 @@ run_id	created	artifact	release	asset
 46914969786	2026-12-02T15:28:17Z	keeperfx-1_4_0_5643-Alpha-patch-symbols	symbols-2026-12	keeperfx-1_4_0_5643-Alpha.exe.debug.xz
 47516919149	2026-12-05T11:55:19Z	keeperfx-linux_x86_64-1_4_0_5644-Alpha-patch-symbols	-	-
 47638058862	2026-12-06T10:22:04Z	keeperfx-1_4_0_5645-Alpha-patch-symbols	symbols-2026-12	keeperfx-1_4_0_5645-Alpha.exe.debug.xz
+48139294001	2026-12-08T19:12:28Z	keeperfx-1_4_0_5646-Alpha-patch-symbols	symbols-2026-12	keeperfx-1_4_0_5646-Alpha.exe.debug.xz
