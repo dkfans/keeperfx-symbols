@@ -391,3 +391,4 @@ run_id	created	artifact	release	asset
 53124224404	2027-01-01T10:14:38Z	keeperfx-1_4_0_5674-Alpha-patch-symbols	symbols-2027-01	keeperfx-1_4_0_5674-Alpha.exe.debug.xz
 53125249595	2027-01-01T10:24:15Z	keeperfx-1_4_0_5675-Alpha-patch-symbols	symbols-2027-01	keeperfx-1_4_0_5675-Alpha.exe.debug.xz
 53132550102	2027-01-01T11:33:05Z	keeperfx-1_4_0_5676-Alpha-patch-symbols	symbols-2027-01	keeperfx-1_4_0_5676-Alpha.exe.debug.xz
+53191352410	2027-01-01T19:57:08Z	keeperfx-1_4_0_5677-Alpha-patch-symbols	symbols-2027-01	keeperfx-1_4_0_5677-Alpha.exe.debug.xz
